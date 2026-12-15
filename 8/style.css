@@ -1,0 +1,30 @@
+body {
+    font-family: Arial;
+    background-color: lightblue;
+    text-align: center;
+}
+
+.box {
+    width: 500px;
+    margin: 100px auto;
+    padding: 30px;
+    background-color: white;
+    border: 2px solid blue;
+    border-radius: 10px;
+}
+
+h1 {
+    color: blue;
+}
+
+p {
+    color: green;
+    font-size: 18px;
+}
+
+button {
+    background-color: green;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+}
